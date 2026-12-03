@@ -6,12 +6,26 @@
       "cost_price": 348.51,
       "entry_date": "2026-11-11",
       "peak_price": 360.8299865722656
+    },
+    {
+      "ticker": "3661.TW",
+      "shares": 2.0,
+      "cost_price": 4200.0,
+      "entry_date": "2026-12-03",
+      "peak_price": 4200.0
+    },
+    {
+      "ticker": "6223.TWO",
+      "shares": 1.0,
+      "cost_price": 5060.0,
+      "entry_date": "2026-12-03",
+      "peak_price": 5060.0
     }
   ],
   "peak_equity": 114921.2,
-  "current_drawdown_pct": 3.22,
+  "current_drawdown_pct": 3.25,
   "risk_scaling_factor": 1.0,
-  "cash": 88396.0,
+  "cash": 74916.82,
   "stop_log": {},
-  "last_updated": "2026-12-02 17:40:40"
+  "last_updated": "2026-12-03 08:00:50"
 }
