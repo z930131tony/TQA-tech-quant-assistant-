@@ -12,20 +12,20 @@
       "shares": 2.0,
       "cost_price": 4200.0,
       "entry_date": "2026-12-03",
-      "peak_price": 4200.0
+      "peak_price": 4570.0
     },
     {
       "ticker": "6223.TWO",
       "shares": 1.0,
       "cost_price": 5060.0,
       "entry_date": "2026-12-03",
-      "peak_price": 5060.0
+      "peak_price": 5155.0
     }
   ],
   "peak_equity": 114921.2,
-  "current_drawdown_pct": 3.48,
+  "current_drawdown_pct": 3.54,
   "risk_scaling_factor": 1.0,
   "cash": 74916.82,
   "stop_log": {},
-  "last_updated": "2026-12-03 21:39:55"
+  "last_updated": "2026-12-04 11:09:07"
 }
