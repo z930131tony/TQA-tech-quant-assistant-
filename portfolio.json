@@ -9,12 +9,12 @@
     }
   ],
   "peak_equity": 114921.2,
-  "current_drawdown_pct": 4.05,
+  "current_drawdown_pct": 4.15,
   "risk_scaling_factor": 1.0,
   "cash": 87251.99,
   "stop_log": {
     "6223.TWO": "2026-12-08",
     "3661.TW": "2026-12-08"
   },
-  "last_updated": "2026-12-09 06:54:02"
+  "last_updated": "2026-12-09 21:30:43"
 }
