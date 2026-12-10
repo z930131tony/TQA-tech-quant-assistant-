@@ -1,20 +1,12 @@
 {
-  "positions": [
-    {
-      "ticker": "AAPL",
-      "shares": 2.0,
-      "cost_price": 348.51,
-      "entry_date": "2026-11-11",
-      "peak_price": 360.8299865722656
-    }
-  ],
+  "positions": [],
   "peak_equity": 114921.2,
-  "current_drawdown_pct": 4.15,
+  "current_drawdown_pct": 4.77,
   "risk_scaling_factor": 1.0,
-  "cash": 87251.99,
+  "cash": 109412.44,
   "stop_log": {
     "6223.TWO": "2026-12-08",
     "3661.TW": "2026-12-08"
   },
-  "last_updated": "2026-12-10 10:34:39"
+  "last_updated": "2026-12-10 23:18:40"
 }
